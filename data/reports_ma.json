@@ -1,0 +1,109 @@
+{
+  "region": "jamaica",
+  "pulled": "2026-12-18 23:00",
+  "reports": 187,
+  "types": ["adult", "bite", "site"],
+  "reports_by_type": {
+    "adult": 105,
+    "bite": 76,
+    "site": 6
+  },
+  "adults_by_species": {
+    "albopictus": 2,
+    "aegypti": 0,
+    "japonicus": 0,
+    "koreicus": 0,
+    "culex": 4,
+    "other": 4,
+    "none": 95
+  },
+  "adults_validated": 5,
+  "species": ["aegypti", "albopictus"],
+  "reports_by_species": {
+    "aegypti": 0,
+    "albopictus": 2
+  },
+  "first_day": "2017-07-17",
+  "last_day": "2026-12-06",
+  "by_year": [
+    {
+      "year": 2026,
+      "species": "albopictus",
+      "reports": 2
+    }
+  ],
+  "by_year_type": [
+    {
+      "year": 2017,
+      "type": "adult",
+      "reports": 2
+    },
+    {
+      "year": 2021,
+      "type": "adult",
+      "reports": 2
+    },
+    {
+      "year": 2021,
+      "type": "bite",
+      "reports": 1
+    },
+    {
+      "year": 2022,
+      "type": "adult",
+      "reports": 1
+    },
+    {
+      "year": 2022,
+      "type": "bite",
+      "reports": 2
+    },
+    {
+      "year": 2024,
+      "type": "adult",
+      "reports": 1
+    },
+    {
+      "year": 2024,
+      "type": "bite",
+      "reports": 1
+    },
+    {
+      "year": 2025,
+      "type": "adult",
+      "reports": 6
+    },
+    {
+      "year": 2025,
+      "type": "bite",
+      "reports": 1
+    },
+    {
+      "year": 2026,
+      "type": "adult",
+      "reports": 93
+    },
+    {
+      "year": 2026,
+      "type": "bite",
+      "reports": 71
+    },
+    {
+      "year": 2026,
+      "type": "site",
+      "reports": 6
+    }
+  ],
+  "area": {
+    "name": "Jamaica",
+    "outline": "data/geo/area.geojson",
+    "centre": {
+      "lat": 18.15,
+      "lon": -77.3
+    },
+    "radius_km": null
+  },
+  "digits": 4,
+  "rule": "Every report that Mosquito Alert's participation page counts for the region (https://labs.mosquitoalert.com/participation/): the latest version of each report, adult mosquitoes, bites and breeding sites, made inside the region's outline since the app's launch; reports their participants deleted are left out. An adult carries its identification once Mosquito Alert's experts, or its AI with high confidence, have made one (validated: by the experts). Positions rounded to 4 decimals of a degree (about 10 m); days in the region's time zone.",
+  "source": "Mosquito Alert (https://www.mosquitoalert.com)"
+}
