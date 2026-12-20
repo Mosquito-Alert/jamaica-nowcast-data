@@ -1,9 +1,9 @@
 # Jamaica mosquito nowcast: data
 
-**Experimental: do not rely on these estimates yet.** They come from a single smart trap, at its current place near
-Spanish Town since 27 November 2026, and the weather, and they have not been checked against other data.
+**Gathering data: do not rely on these estimates yet.**
 
-Daily estimates of the activity of *Aedes* mosquitoes near Spanish Town, Jamaica. This repository holds every
+Daily estimates of the activity of *Aedes* mosquitoes near Spanish Town, Jamaica, from a single smart trap, at its
+current place since 27 November 2026, and the weather; they have not been checked against other data. This repository holds every
 estimate published by the site [labs.mosquitoalert.com/jamaica-nowcast](https://labs.mosquitoalert.com/jamaica-nowcast/),
 and is updated every morning. The site's own code is in
 [Mosquito-Alert/jamaica-nowcast](https://github.com/Mosquito-Alert/jamaica-nowcast). The site is a preview: it is
@@ -31,18 +31,25 @@ digits; the archive keeps them as published.
 | `data/series_citywide.csv` | The estimates of every day as first published: the expected catch of the smart trap (`smart_trap_catch_mean`), with its 90% interval (`_q05`, `_q95`), and the day each was published (`issue_date`). The days before the site's first run were estimated by that run. |
 | `data/provisional_citywide.csv` | The provisional days of the newest issue: the days after the last day of the series, up to the day of publication, with the same columns. Replaced every morning. |
 | `data/hourly_citywide.csv` | The hourly forecast of the newest issue: the expected catch of the smart trap in each hour of the day of publication and the six days after it, with its 90% interval, from that morning's ECMWF forecast (IFS) adjusted to ERA5-Land. Each row is an hour, given by its start in UTC (`time_utc`) and in Jamaica (`date`, `hour`); `latest.json` gives each day's sunrise, sunset and total. Replaced every morning. |
+| `data/series_cells_YYYY.csv` | The squares of the site's map, one file a year: for each day and each of ERA5-Land's weather cells on the island (`cell`; squares of 0.1°, about 10 km across), the expected catch of a smart trap placed there (`smart_trap_catch_mean`, with its 90% interval, `_q05`, `_q95`), from that cell's weather alone, with the model of the daily estimates, and whether an input of the day went beyond the weather the model was fitted on and was held at the edge of what it has seen (`held`; most days of most cells, as the model has seen only a few weeks of weather near Spanish Town). Computed again every morning for every day, with that morning's model, and not kept in the archive. |
+| `data/provisional_cells.csv` | The same for the provisional days of the newest issue. Replaced every morning. |
+| `data/geo/cells.geojson` | The shapes of the squares: each cell's land within Jamaica's outline, with the cell's name and grid point (`cell`, `latitude`, `longitude`). On the coast, land in a cell that ERA5-Land counts as sea goes to the nearest cell. |
+| `data/cells.json` | The squares at a glance: how many, the model, the first and last day, the provisional days and the day of the issue. |
+| `data/reports_ma.csv` | The circles of the site's map: every report that Mosquito Alert's participation page counts for Jamaica (adult mosquitoes, bites and breeding sites), except those their participants deleted: the day, the position rounded to four decimals of a degree (about 10 m), the type of report, an adult's species once Mosquito Alert's experts or its AI with high confidence have identified it, and whether the experts did (`validated`). `data/reports_ma.json` counts them. Updated every day. |
 | `data/runs.csv` | One line for each morning's run: when it started, what it did, and its notes. |
 | `data/latest.json` | The newest issue at a glance. |
 | `archive/as_issued/YYYY/MM/DD/` | Every morning's issue exactly as published, never revised: the new days of the series, the provisional days, the hourly forecast (`hourly_citywide.csv`, and `hourly_days.csv` with each day's sunrise, sunset and total), the run's record (the newest data of each source and the model's summary) and checksums (`SHA256SUMS`). On a morning when the weather record has not advanced, no day enters the series. |
 
-Each day's estimate is kept as it was first published: later data do not revise it. That makes it possible to
-check the nowcasts against what happened with exactly what was known each morning.
+Each day's estimate in the series is kept as it was first published: later data do not revise it. That makes it
+possible to check the nowcasts against what happened with exactly what was known each morning.
 
 **Expected catch of the smart trap**: the number of female *Aedes* mosquitoes that the trap would catch in a day at
 its current place. The trap tells *Aedes* from *Culex*, but not one *Aedes* species from another; in Jamaica, most
 are probably *Aedes aegypti*. The trap does not report the hours in which it was working, so every hour from the
-first count of a run of days to the last is taken as working. The estimates say nothing about other places in
-Jamaica.
+first count of a run of days to the last is taken as working. The series is for the trap's place. The squares of
+the map give the same model's estimate with each cell's weather: from square to square it changes only with the
+weather, so they show how the weather favours the mosquitoes from place to place, not where they live. In the hills
+and mountains, cooler than anything the model has seen, the squares are likely to overstate the catch.
 
 ## Licence
 
