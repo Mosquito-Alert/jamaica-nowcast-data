@@ -2,89 +2,90 @@
   "region": "jamaica",
   "tier": "T1",
   "measures": ["smart_trap_catch"],
-  "issue_date": "2026-12-21",
-  "last_day": "2026-12-13",
+  "issue_date": "2026-12-22",
+  "last_day": "2026-12-14",
   "years": [2026],
   "inputs": {
-    "weather": "2026-12-13",
-    "smart_traps": "2026-12-13",
-    "mosquito_alert_reports": "2026-12-20"
+    "weather": "2026-12-14",
+    "smart_traps": "2026-12-14",
+    "mosquito_alert_reports": "2026-12-21"
   },
   "city": {
-    "date": "2026-12-21",
-    "smart_trap_catch_mean": 30.24,
-    "smart_trap_catch_q05": 24.77,
-    "smart_trap_catch_q95": 37.14
+    "date": "2026-12-22",
+    "smart_trap_catch_mean": 27,
+    "smart_trap_catch_q05": 23.12,
+    "smart_trap_catch_q95": 31.44
   },
   "provisional": {
-    "first_day": "2026-12-14",
-    "last_day": "2026-12-21",
+    "first_day": "2026-12-15",
+    "last_day": "2026-12-22",
     "days": 8,
     "weather": "ECMWF IFS (Open-Meteo), corrected towards the weather record"
   },
   "hourly": {
-    "first_hour_utc": "2026-12-21T05:00Z",
-    "last_hour_utc": "2026-12-28T04:00Z",
+    "first_hour_utc": "2026-12-22T05:00Z",
+    "last_hour_utc": "2026-12-29T04:00Z",
     "days": [
-      {
-        "date": "2026-12-21",
-        "sunrise_utc": "2026-12-21T11:35Z",
-        "sunset_utc": "2026-12-21T22:38Z",
-        "smart_trap_catch_mean": 30.24,
-        "smart_trap_catch_q05": 24.77,
-        "smart_trap_catch_q95": 37.14
-      },
       {
         "date": "2026-12-22",
         "sunrise_utc": "2026-12-22T11:36Z",
         "sunset_utc": "2026-12-22T22:39Z",
-        "smart_trap_catch_mean": 33.55,
-        "smart_trap_catch_q05": 27.3,
-        "smart_trap_catch_q95": 41.98
+        "smart_trap_catch_mean": 27,
+        "smart_trap_catch_q05": 23.12,
+        "smart_trap_catch_q95": 31.44
       },
       {
         "date": "2026-12-23",
         "sunrise_utc": "2026-12-23T11:36Z",
         "sunset_utc": "2026-12-23T22:39Z",
-        "smart_trap_catch_mean": 29.27,
-        "smart_trap_catch_q05": 22.99,
-        "smart_trap_catch_q95": 38.23
+        "smart_trap_catch_mean": 27.38,
+        "smart_trap_catch_q05": 20.72,
+        "smart_trap_catch_q95": 36.12
       },
       {
         "date": "2026-12-24",
         "sunrise_utc": "2026-12-24T11:37Z",
         "sunset_utc": "2026-12-24T22:40Z",
-        "smart_trap_catch_mean": 29.7,
-        "smart_trap_catch_q05": 23.62,
-        "smart_trap_catch_q95": 38.08
+        "smart_trap_catch_mean": 27.24,
+        "smart_trap_catch_q05": 20.76,
+        "smart_trap_catch_q95": 34.61
       },
       {
         "date": "2026-12-25",
         "sunrise_utc": "2026-12-25T11:37Z",
         "sunset_utc": "2026-12-25T22:40Z",
-        "smart_trap_catch_mean": 22.81,
-        "smart_trap_catch_q05": 19.42,
-        "smart_trap_catch_q95": 26.77
+        "smart_trap_catch_mean": 19.15,
+        "smart_trap_catch_q05": 15.96,
+        "smart_trap_catch_q95": 22.55
       },
       {
         "date": "2026-12-26",
         "sunrise_utc": "2026-12-26T11:37Z",
         "sunset_utc": "2026-12-26T22:41Z",
-        "smart_trap_catch_mean": 24.37,
-        "smart_trap_catch_q05": 19.49,
-        "smart_trap_catch_q95": 30.97
+        "smart_trap_catch_mean": 17.24,
+        "smart_trap_catch_q05": 15.26,
+        "smart_trap_catch_q95": 19.8
       },
       {
         "date": "2026-12-27",
         "sunrise_utc": "2026-12-27T11:38Z",
         "sunset_utc": "2026-12-27T22:41Z",
-        "smart_trap_catch_mean": 19.57,
-        "smart_trap_catch_q05": 16.05,
-        "smart_trap_catch_q95": 24.65
+        "smart_trap_catch_mean": 25.09,
+        "smart_trap_catch_q05": 21.21,
+        "smart_trap_catch_q95": 28.8
+      },
+      {
+        "date": "2026-12-28",
+        "sunrise_utc": "2026-12-28T11:38Z",
+        "sunset_utc": "2026-12-28T22:42Z",
+        "smart_trap_catch_mean": 36.53,
+        "smart_trap_catch_q05": 21.17,
+        "smart_trap_catch_q95": 66.56
       }
     ],
     "measure": "expected catch of one smart trap per hour"
   },
+  "activity": null,
   "settings": {
     "draws": 200,
     "year_terms": "none in the model (the weather-only model)"

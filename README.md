@@ -33,7 +33,7 @@ digits; the archive keeps them as published.
 | `data/hourly_citywide.csv` | The hourly forecast of the newest issue: the expected catch of the smart trap in each hour of the day of publication and the six days after it, with its 90% interval, from that morning's ECMWF forecast (IFS) adjusted to ERA5-Land. Each row is an hour, given by its start in UTC (`time_utc`) and in Jamaica (`date`, `hour`); `latest.json` gives each day's sunrise, sunset and total. Replaced every morning. |
 | `data/series_cells_YYYY.csv` | The squares of the site's map, one file a year: for each day and each of ERA5-Land's weather cells on the island (`cell`; squares of 0.1°, about 10 km across), the expected catch of a smart trap placed there (`smart_trap_catch_mean`, with its 90% interval, `_q05`, `_q95`), from that cell's weather alone, with the model of the daily estimates, and whether an input of the day went beyond the weather the model was fitted on and was held at the edge of what it has seen (`held`; most days of most cells, as the model has seen only a few weeks of weather near Spanish Town). Computed again every morning for every day, with that morning's model, and not kept in the archive. |
 | `data/provisional_cells.csv` | The same for the provisional days of the newest issue. Replaced every morning. |
-| `data/geo/cells.geojson` | The shapes of the squares: each cell's land within Jamaica's outline, with the cell's name and grid point (`cell`, `latitude`, `longitude`). On the coast, land in a cell that ERA5-Land counts as sea goes to the nearest cell. |
+| `data/geo/cells.geojson` | The squares: each cell's square, cut to Jamaica's outline, with the cell's name and grid point (`cell`, `latitude`, `longitude`). On the coast, a square that ERA5-Land counts as sea takes the values of the neighbouring cell nearest to its land: it carries that cell's name and grid point, with `sea` true. |
 | `data/cells.json` | The squares at a glance: how many, the model, the first and last day, the provisional days and the day of the issue. |
 | `data/reports_ma.csv` | The circles of the site's map: every report that Mosquito Alert's participation page counts for Jamaica (adult mosquitoes, bites and breeding sites), except those their participants deleted: the day, the position rounded to four decimals of a degree (about 10 m), the type of report, an adult's species once Mosquito Alert's experts or its AI with high confidence have identified it, and whether the experts did (`validated`). `data/reports_ma.json` counts them. Updated every day. |
 | `data/runs.csv` | One line for each morning's run: when it started, what it did, and its notes. |
@@ -48,8 +48,9 @@ its current place. The trap tells *Aedes* from *Culex*, but not one *Aedes* spec
 are probably *Aedes aegypti*. The trap does not report the hours in which it was working, so every hour from the
 first count of a run of days to the last is taken as working. The series is for the trap's place. The squares of
 the map give the same model's estimate with each cell's weather: from square to square it changes only with the
-weather, so they show how the weather favours the mosquitoes from place to place, not where they live. In the hills
-and mountains, cooler than anything the model has seen, the squares are likely to overstate the catch.
+weather, so they show the weather's effect on the expected catch from place to place, not differences in mosquito
+populations between places. In the hills and mountains, cooler than anything the model has seen, the squares are
+likely to overstate the catch.
 
 ## Licence
 
