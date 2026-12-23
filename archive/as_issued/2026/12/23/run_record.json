@@ -1,0 +1,49 @@
+{
+  "region": "jamaica",
+  "tier": "T1",
+  "issue_date": "2026-12-23",
+  "asof": "2026-12-15",
+  "started": "2026-12-23 08:17:27",
+  "inputs": {
+    "weather": "2026-12-15",
+    "smart_traps": "2026-12-15",
+    "mosquito_alert_reports": "2026-12-22"
+  },
+  "weather": {
+    "source": "ERA5-Land (Copernicus Climate Data Store, point time series): 2 m temperature and dewpoint, 10 m wind; ECMWF IFS (Open-Meteo) for the provisional days and the hours",
+    "points": [
+      {
+        "latitude": 18,
+        "longitude": -77
+      }
+    ],
+    "cells": null,
+    "last_hour_utc": "2026-12-16 23:00",
+    "correction": {
+      "first_day": "2026-12-03",
+      "last_day": "2026-12-16"
+    },
+    "forecast_overlap": {
+      "hours": 48,
+      "t": 0,
+      "d": 0,
+      "w": 0
+    }
+  },
+  "devices": 1,
+  "model": {
+    "type": "weather_only",
+    "source": null,
+    "trap_hours": 455,
+    "devices": 1,
+    "nb_size": 5.2049828870882,
+    "fixed": {
+      "(Intercept)": -0.6146,
+      "wind_z": -0.07148,
+      "rh_dm_z": 0.1957
+    }
+  },
+  "new_dates": "2026-12-15",
+  "draws": 200,
+  "notes": ["provisional days: weather beyond the range of the fit held at its edge (the day's humidity on 19 Dec, 20 Dec; temperature on 17 Dec, 18 Dec, 20 Dec; wind on 18 Dec, 19 Dec, 23 Dec)", "hourly forecast: weather beyond the range of the fit held at its edge (the day's humidity on 28 Dec, 29 Dec; temperature on 25 Dec, 29 Dec; wind on 23 Dec, 24 Dec, 28 Dec, 29 Dec)"]
+}
