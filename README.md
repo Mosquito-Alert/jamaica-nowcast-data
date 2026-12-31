@@ -10,7 +10,7 @@ repository holds every estimate published by the site
 still being built, and the files below may change.
 
 The estimates adapt the smart-trap model of the article *Nowcasting, Hindcasting, and Forecasting Urban Vector
-Mosquitoes for Public Health Decision-Making* (Palmer et al., submitted), developed for Barcelona, to one trap with
+Mosquitoes for Public Health Decision-Making* (Palmer et al., [preprint](https://doi.org/10.64898/2026.12.19.775505)), developed for Barcelona, to one trap with
 weeks of counts. Every morning the model is fitted again to the trap's counts since 27 November 2026, all of them from
 St. Catherine, with that place's hourly ERA5-Land weather record; its few counts from before that day are left out. It relates the catch to the hour's temperature and wind, the day's
 humidity, and the time of day relative to sunrise and sunset. With weeks of counts it has no season: how the activity
@@ -63,7 +63,7 @@ Change Service information). The weather of the provisional days and of the hour
 ## How to cite
 
 Palmer JRB, Eritja R, Sanpera-Calbet I, Montalvo T, Encarnação J, Michaelakis A, Molina I, Bartumeus F.
-Nowcasting, Hindcasting, and Forecasting Urban Vector Mosquitoes for Public Health Decision-Making. Submitted.
+Nowcasting, Hindcasting, and Forecasting Urban Vector Mosquitoes for Public Health Decision-Making. Preprint, bioRxiv: [doi:10.64898/2026.12.19.775505](https://doi.org/10.64898/2026.12.19.775505).
 Code: [doi:10.5281/zenodo.24609858](https://doi.org/10.5281/zenodo.24609858).
 
 ## Funding
